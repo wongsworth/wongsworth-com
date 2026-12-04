@@ -209,6 +209,7 @@ body {
 .numbers div {
   display: flex;
   flex-direction: column-reverse;
+  justify-content: flex-end;
   align-items: flex-start;
 }
 .numbers dd {
