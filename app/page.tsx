@@ -131,7 +131,7 @@ export default function Home() {
           </a>
         </div>
         <div className="career">
-          <h3>Founder & independent operator</h3>
+          <h3>Founder & Independent Operator</h3>
           <p>
             Through Wongsworth Media Group I build products and publish across
             channels. Recent work includes Toronto Realty Report, an editorial
