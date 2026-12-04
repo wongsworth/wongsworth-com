@@ -4,7 +4,7 @@ export default function Header() {
   return (
     <header className="mast wrap">
       <Link className="signature" href="/">
-        Wongsworth<span>.</span>
+        Ben Wong<span>.</span>
       </Link>
       <nav aria-label="Main navigation">
         <Link href="/#work">Projects</Link>
