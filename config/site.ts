@@ -1,8 +1,8 @@
 export const siteConfig = {
-  name: "Benjamin Wong",
+  name: "Ben Wong",
   company: "Wongsworth Media Group Inc.",
-  title: "Wongsworth | Professional Timeline",
-  description: "Professional timeline showcasing career milestones and achievements. A reverse-chronological journey through my professional experience.",
+  title: "Ben Wong | Wongsworth Media Group",
+  description: "Ben Wong’s portfolio of independent products, media projects, and career milestones, from TwistedSifter to PNLVID and TokenChasers.",
   location: "Toronto, Canada",
   social: {
     linkedin: "https://linkedin.com/in/wongbm", // Update with your LinkedIn
@@ -21,7 +21,7 @@ export const siteConfig = {
     "professional experience",
   ],
   author: {
-    name: "Benjamin Wong",
+    name: "Ben Wong",
     url: "https://wongsworth.com",
   },
   creator: "Wongsworth",
