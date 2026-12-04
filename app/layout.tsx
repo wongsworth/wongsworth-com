@@ -5,8 +5,6 @@ import { siteConfig } from "@/config/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
-
-
 export const metadata: Metadata = {
   title: siteConfig.title,
   description: siteConfig.description,
@@ -45,9 +43,7 @@ export default function RootLayout({
       <body>
         <div className="min-h-screen flex flex-col">
           <Header />
-          <main className="flex-1">
-            {children}
-          </main>
+          <main className="flex-1">{children}</main>
           <Footer />
         </div>
       </body>
