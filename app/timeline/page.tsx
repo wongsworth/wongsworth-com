@@ -1,15 +1,12 @@
 import TimelineMDX from "@/content/timeline.mdx";
+import Updates from "@/components/Updates";
+
+export const metadata = { title: "Timeline | Ben Wong" };
 
 export default function TimelinePage() {
-  return (
-    <div className="container-custom py-12 md:py-20">
-      <div className="mb-12 md:mb-16">
-        <h1 className="text-4xl md:text-5xl font-bold mb-4">Career Timeline</h1>
-        <p className="text-lg text-gray-700">
-          A reverse-chronological journey through my professional milestones
-        </p>
-      </div>
-      <TimelineMDX />
-    </div>
-  );
+  return <div className="container-custom py-12">
+    <h1 className="mb-4">Project & career timeline</h1>
+    <p className="mb-8">Builds, experiments, and milestones from my work.</p>
+    <Updates/><div className="mt-12"><TimelineMDX/></div>
+  </div>;
 }

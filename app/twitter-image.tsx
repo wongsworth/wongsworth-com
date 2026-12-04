@@ -2,7 +2,7 @@ import { ImageResponse } from 'next/og'
 import { siteConfig } from '@/config/site'
 
 // Image metadata
-export const alt = `${siteConfig.name} - Professional Timeline`
+export const alt = `${siteConfig.name} - Products, publishing & audience growth`
 export const size = {
   width: 1200,
   height: 630,
@@ -54,7 +54,7 @@ export default async function TwitterImage() {
               maxWidth: '800px',
             }}
           >
-            Professional Timeline
+            Products, publishing & audience growth
           </div>
           <div
             style={{
