@@ -6,7 +6,7 @@ export default function Updates() {
       {updates.map((update) => (
         <li key={update.title}>
           <span>{update.date}</span>
-          <a href={update.href}>{update.title} ↗</a>
+          <a href={update.href}>{update.title} →</a>
         </li>
       ))}
     </ul>
