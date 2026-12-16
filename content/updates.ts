@@ -1,17 +1,17 @@
 export const updates = [
   {
-    date: "Dec 4, 2026",
-    title: "TokenChasers allowlist scheduled for 3 p.m. ET",
-    href: "https://opensea.io/collection/tokenchasers/overview",
+    date: "Dec 16, 2026",
+    title: "Showments tests offline search across 9,843 concert listings",
+    href: "/timeline#showments-concert-search",
   },
   {
-    date: "Dec 2026",
-    title: "PNLVID is live for beta testing",
-    href: "https://pnlvid.com",
+    date: "Dec 16, 2026",
+    title: "PNLVID exports ten test replays across four networks",
+    href: "/timeline#pnlvid-replay-testing",
   },
   {
-    date: "Jul 2026",
-    title: "Property Relay is serving four landlord clients",
-    href: "https://propertyrelay.ca",
+    date: "Dec 8, 2026",
+    title: "TokenChasers reveals all 1,000 portraits after minting out",
+    href: "/timeline#tokenchasers-reveal",
   },
 ];

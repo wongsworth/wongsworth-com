@@ -6,27 +6,30 @@ const projects = [
   {
     id: "pnlvid",
     name: "PNLVID",
+    preview: "pnlvid",
     status: "Live beta",
     title: "Turn your trades into stories.",
-    copy: "I built a video tool for on-chain traders. It takes the buys and sells in a public wallet and turns them into a chart replay you can share.",
+    copy: "I built PNLVID so traders can turn a coin trade or an NFT flip into a video. Paste a public wallet, see which trades have enough price history to calculate a return, and export the replay.",
     href: "https://pnlvid.com",
     action: "Try the beta",
   },
   {
     id: "tokenchasers",
     name: "TokenChasers",
-    status: "Live",
+    preview: "tokenchasers-minted",
+    status: "Minted out",
     title: "A cast of characters for crypto.",
-    copy: "My first Ethereum NFT collection. I developed the visual identity, shaped the character lineup, and created the launch site and campaign.",
+    copy: "I created a collection of 1,000 character portraits on Ethereum and ran its launch. The free mint filled on December 6. All 1,000 portraits are now revealed, and anyone can use or remix the artwork.",
     href: "https://tokenchasers.com",
     action: "Explore the collection",
   },
   {
     id: "showments",
     name: "Showments",
-    status: "In development",
-    title: "Collect the shows you were there for.",
-    copy: "After 500+ concerts, I wanted a better way to remember them. I’m building a digital concert passport where fans scan in at a show and later reveal a collectible from the artist.",
+    preview: "showments-passport",
+    status: "Private iPhone testing",
+    title: "A passport for the shows you’ve seen.",
+    copy: "After 500+ concerts, I wanted a better answer to “When did I see that band?” I built a concert journal where I can log shows, turn photos and clips into concert cards, and search my Passport offline.",
   },
 ];
 
@@ -104,8 +107,8 @@ export default function Home() {
                 preload="none"
                 controls
                 playsInline
-                poster={"/work/" + p.id + ".jpg"}
-                src={"/work/" + p.id + ".mp4"}
+                poster={"/work/" + p.preview + ".jpg"}
+                src={"/work/" + p.preview + ".mp4"}
               />
               <div className="project-label">
                 <h3>{p.name}</h3>

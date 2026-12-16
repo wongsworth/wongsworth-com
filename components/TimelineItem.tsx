@@ -1,6 +1,7 @@
 import { ReactNode } from 'react';
 
 interface TimelineItemProps {
+  id?: string;
   date: string;
   title: string;
   tags?: string[];
@@ -11,7 +12,7 @@ interface TimelineItemProps {
  * Simplified Timeline Item for use in MDX files
  * More ergonomic than TimelineEntry which requires a full Milestone object
  */
-export default function TimelineItem({ date, title, tags, children }: TimelineItemProps) {
+export default function TimelineItem({ id, date, title, tags, children }: TimelineItemProps) {
   return (
     <div className="relative pl-8 md:pl-20 mb-12 md:mb-16">
       {/* Timeline dot */}
@@ -20,7 +21,7 @@ export default function TimelineItem({ date, title, tags, children }: TimelineIt
         aria-hidden="true" 
       />
       
-      <article>
+      <article id={id}>
         <div className="space-y-4">
           {/* Date */}
           <time className="text-lg md:text-xl font-semibold text-gray-700">
